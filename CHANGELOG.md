@@ -1,14 +1,14 @@
 # Change record
 
-## 12 December 2026 — public reader link check (prepared)
+## 12 December 2026 — public reader link check (verified)
 
-**Status: PREPARED; first real workflow run PENDING.** This entry records a reviewable link-maintenance workflow, not a successful live run.
+**Status: VERIFIED IN GITHUB ACTIONS.** The first live [run 48959690300](https://github.com/A185228/alec-daschner-work-profile/actions/runs/48959690300) passed on 12 December 2026 at reviewed PR head 64409581f4730403d43de66fc03b087bf7486973.
 
 **Confirmed gap:** This documentation repository had no automated check of its official current reader links.
 
 **Change:** Add a fixed manifest of ten existing README URLs: two language homepages, four current product pages and four matching free PDF samples. Add a small local guard and a pinned Lychee workflow for manual runs, relevant pull requests/main pushes and Monday 07:17 SAST checks. README and its public author copy are unchanged.
 
-**Checks:** Validate YAML, exact URL count/allowlist, URL components, README agreement, pinned actions, fixed HEAD-only arguments, read-only permissions and public-repository condition locally. The first actual GitHub run remains pending.
+**Checks:** Local YAML, exact URL count/allowlist, URL components, README agreement, pinned actions, fixed HEAD-only arguments, read-only permissions and public-repository condition passed. Independent review found no must-fix issue; remote content matched the reviewed five-file candidate and README stayed unchanged. The first real run reported 10 total / 10 successful, with zero timeouts, redirects, exclusions, unknown results or errors. All job steps passed.
 
 **Consequences:** Results will appear in the job summary. There is no site build or deployment, remote document crawl, paid-file check, account action, issue/comment creation, cache or artifact upload. Issue #2 remains open. The complete live-shop source and successful paid delivery remain outside this workflow.
 
