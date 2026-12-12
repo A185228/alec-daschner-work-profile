@@ -21,9 +21,9 @@ My current revised memoirs are available in English and Afrikaans.
 - [English — Books, audiobooks and free samples](https://alec-p-daschner.pages.dev/en/)
 - [Afrikaans — Boeke, oudioboeke en gratis uittreksels](https://alec-p-daschner.pages.dev/af/)
 
-Readers can explore free reading and listening samples, purchase complete PDF ebooks, audiobooks or combined reading and listening editions through the official bookshop.
+Read or listen to a free opening sample, then choose your title, language and format in the official bookshop above. Complete PDF ebooks, audiobooks and matching PDF + audiobook bundles are available to buy, with payment through Payfast.
 
-Audiobook narration is AI-generated and is not the author's own voice. Selected Kindle and printed editions are also linked from the English bookshop.
+Audiobook narration is AI-generated and is not the author's own voice. Selected Kindle and printed editions are also linked from the English bookshop. Amazon handles those purchases and delivery separately.
 
 Visit the official website for current prices, availability and purchasing information.
 
