@@ -1,5 +1,15 @@
 # Change record
 
+## 12 December 2026 — Payfast purchase invitation
+
+**Change scope:** Author-profile purchase wording. Publication and automated link-check evidence belong in the associated maintenance pull request.
+
+**Reason and change:** Make the existing reader invitation clearer: opening samples are free; complete PDF ebooks, audiobooks and matching bundles are available to buy through the official bookshop with payment through Payfast. Clarify that Amazon handles purchases and delivery of its linked editions separately.
+
+**Evidence and checks:** The live English homepage was checked on 12 December 2026 for the Payfast route and the separate Amazon purchase and delivery wording. Local comparison confirms every README URL is unchanged, including the ten approved author-shop URLs. The AI narration disclosure and earlier-edition note are preserved. The existing public-reader-link guard, manifest and workflow are unchanged; their next run must be checked separately.
+
+**Consequences:** Documentation only. No prices, security guarantees, checkout changes or site deployment are introduced. Live-shop source and successful paid-delivery checks remain separate; issue #2 stays open.
+
 ## 12 December 2026 — public reader link check (verified)
 
 **Status: VERIFIED IN GITHUB ACTIONS.** The first live [run 48959690300](https://github.com/A185228/alec-daschner-work-profile/actions/runs/48959690300) passed on 12 December 2026 at reviewed PR head 64409581f4730403d43de66fc03b087bf7486973.
