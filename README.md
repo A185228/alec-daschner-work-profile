@@ -1,6 +1,6 @@
 # Alec Petrus Daschner (Alec P. Daschner) — Author
 
-I am Alec Petrus Daschner, a South African author writing personal memoirs about family, work, loss, marriage, Christian faith and personal responsibility.
+I’m Alec Petrus Daschner, also known to readers as Alec P. Daschner. I’m a South African author writing about family, work, loss, marriage, Christian faith and personal responsibility. My current memoirs are *The Life I Still Have* and *Under the Tree*. Read or listen to a free sample in [English](https://alec-p-daschner.pages.dev/en/) or [Afrikaans](https://alec-p-daschner.pages.dev/af/).
 
 ## Current publications
 
