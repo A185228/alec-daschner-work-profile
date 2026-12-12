@@ -1,22 +1,22 @@
 # Change record
 
-## 12 December 2026 — About description correction (pending)
+## 12 December 2026 — About description correction (completed)
 
-**Status: PENDING.** The GitHub About description has not been changed. This entry records the reviewed wording for a later UI update.
+**Status: COMPLETED.** The reviewed About description was saved through GitHub's repository metadata UI and independently verified against the public repository metadata on 12 December 2026.
 
-**Confirmed defect:** The existing About description presents complete books as free:
+**Confirmed defect:** The previous About description presented complete books as free:
 
 > Alec P. Daschner — author records and maintenance. Official books available for free personal reading in English and Afrikaans.
 
-**Reviewed replacement (161 characters):**
+**Applied description (161 characters):**
 
 > Alec Petrus Daschner — South African memoir author. Read free English and Afrikaans samples; explore complete PDF ebooks and audiobooks in the official bookshop.
 
 **Homepage:** https://alec-p-daschner.pages.dev — unchanged.
 
-**Checks:** Compared the public About description with the current README's author identity, English and Afrikaans samples, and complete PDF ebook and audiobook offerings. Read PORTFOLIO-GUIDE.md and preserved the existing change record.
+**Checks:** Read back the public repository description and confirmed it exactly matches the reviewed wording; verified the homepage and README are unchanged. Compared the wording with the README's author identity, English and Afrikaans samples, and complete PDF ebook and audiobook offerings. Followed PORTFOLIO-GUIDE.md and preserved the existing change record.
 
-**Consequences:** Once applied, the About description will distinguish free samples from complete editions and direct readers to the official bookshop. This PR records the proposed metadata correction only; README, the homepage and existing English/Afrikaans links remain unchanged.
+**Consequences:** The public About description now distinguishes free samples from complete editions and directs readers to the official bookshop. This change updates repository metadata and its maintenance record; README, the homepage and existing English/Afrikaans links remain unchanged.
 
 ## 11 October 2026 — author-only consolidation candidate
 
