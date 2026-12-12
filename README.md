@@ -7,12 +7,14 @@ I’m Alec Petrus Daschner, also known to readers as Alec P. Daschner. I’m a S
 My current revised memoirs are available in English and Afrikaans.
 
 **Book 1**
-- English: The Life I Still Have
-- Afrikaans: Die Lewe Wat Ek Nog Het
+
+- English: [The Life I Still Have](https://alec-p-daschner.pages.dev/en/books/the-life-i-still-have/) · [Free opening sample (PDF)](https://alec-p-daschner.pages.dev/samples/the-life-i-still-have-sample.pdf)
+- Afrikaans: [Die Lewe Wat Ek Nog Het](https://alec-p-daschner.pages.dev/af/books/die-lewe-wat-ek-nog-het/) · [Gratis openingsuittreksel (PDF)](https://alec-p-daschner.pages.dev/samples/die-lewe-wat-ek-nog-het-sample.pdf)
 
 **Book 2**
-- English: Under the Tree
-- Afrikaans: Onder die Boom
+
+- English: [Under the Tree](https://alec-p-daschner.pages.dev/en/books/under-the-tree/) · [Free opening sample (PDF)](https://alec-p-daschner.pages.dev/samples/under-the-tree-sample.pdf)
+- Afrikaans: [Onder die Boom](https://alec-p-daschner.pages.dev/af/books/onder-die-boom/) · [Gratis openingsuittreksel (PDF)](https://alec-p-daschner.pages.dev/samples/onder-die-boom-sample.pdf)
 
 ## Official author website and bookshop
 
