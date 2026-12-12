@@ -1,5 +1,23 @@
 # Change record
 
+## 12 December 2026 — About description correction (pending)
+
+**Status: PENDING.** The GitHub About description has not been changed. This entry records the reviewed wording for a later UI update.
+
+**Confirmed defect:** The existing About description presents complete books as free:
+
+> Alec P. Daschner — author records and maintenance. Official books available for free personal reading in English and Afrikaans.
+
+**Reviewed replacement (161 characters):**
+
+> Alec Petrus Daschner — South African memoir author. Read free English and Afrikaans samples; explore complete PDF ebooks and audiobooks in the official bookshop.
+
+**Homepage:** https://alec-p-daschner.pages.dev — unchanged.
+
+**Checks:** Compared the public About description with the current README's author identity, English and Afrikaans samples, and complete PDF ebook and audiobook offerings. Read PORTFOLIO-GUIDE.md and preserved the existing change record.
+
+**Consequences:** Once applied, the About description will distinguish free samples from complete editions and direct readers to the official bookshop. This PR records the proposed metadata correction only; README, the homepage and existing English/Afrikaans links remain unchanged.
+
 ## 11 October 2026 — author-only consolidation candidate
 
 Owner instruction: author only.
